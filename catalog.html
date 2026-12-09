@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ноутбуки, смартфоны и аксессуары с характеристиками и ценами.">
+  <title>Каталог — Импульс</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/interactive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">↯</span> Импульс</a>
+      <nav class="site-nav site-nav--wide" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Товары</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <details class="site-menu">
+        <summary class="site-menu__toggle">Меню</summary>
+        <nav class="site-nav site-nav--compact" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Товары</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      </details>
+      <a class="site-header__action" href="order.html">Оставить заявку ↗</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="container page-intro">
+      <nav class="breadcrumb" aria-label="Хлебные крошки">
+        <ol><li><a href="index.html">Главная</a></li><li aria-current="page">Каталог</li></ol>
+      </nav>
+      <h1>Каталог</h1>
+      <p>Восемь моделей для учёбы, работы и отдыха.</p>
+    </div>
+    <div class="container catalog-layout">
+      <aside class="catalog-filter panel">
+        <h2>Подбор товаров</h2>
+        <form class="shop-form" id="catalog-filters">
+          <div class="shop-form__field"><label for="catalog-search">Название</label><input id="catalog-search" name="search" type="search" placeholder="Например, Pulse"></div>
+          <div class="shop-form__field"><label for="catalog-category">Категория</label><select id="catalog-category" name="category"><option value="">Все категории</option></select></div>
+          <div class="shop-form__field"><label for="catalog-sort">Сортировка</label><select id="catalog-sort" name="sort">
+            <option value="">По умолчанию</option><option value="price-up">Сначала дешевле</option><option value="price-down">Сначала дороже</option><option value="title">По названию</option>
+          </select></div>
+          <div class="shop-form__check"><input id="catalog-available" name="available" type="checkbox"><label for="catalog-available">Только в наличии</label></div>
+          <button type="button" class="button button--secondary" data-reset-filters>Сбросить</button>
+        </form>
+      </aside>
+      <div>
+        <section aria-labelledby="catalog-heading">
+          <div class="section__heading"><h2 id="catalog-heading">Товары</h2><p id="catalog-status" role="status"></p></div>
+          <noscript><p>Для интерактивного каталога включите JavaScript.</p></noscript>
+          <div id="catalog-grid" class="card-grid"></div>
+          <div id="catalog-empty" class="panel" hidden><h3>Товары не найдены</h3><p>Измените запрос или сбросьте фильтры.</p><button type="button" class="button" data-reset-filters>Показать все товары</button></div>
+        </section>
+        <section class="section" id="compare">
+          <h2>Сравнение ноутбуков</h2>
+          <div class="table-scroll" role="region" aria-label="Таблица сравнения ноутбуков">
+            <table role="table" class="spec-table spec-table--compare">
+              <caption>Orbit 14 Pro и Forma 15 Air</caption>
+              <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Параметр</th><th scope="col" role="columnheader">Orbit 14 Pro</th><th scope="col" role="columnheader">Forma 15 Air</th></tr></thead>
+              <tbody role="rowgroup">
+                <tr role="row"><th scope="row" role="rowheader">Экран</th><td role="cell"><span class="spec-table__model" aria-hidden="true">Orbit 14 Pro</span>14″ OLED</td><td role="cell"><span class="spec-table__model" aria-hidden="true">Forma 15 Air</span>15,6″ IPS</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Память</th><td role="cell"><span class="spec-table__model" aria-hidden="true">Orbit 14 Pro</span>16 ГБ</td><td role="cell"><span class="spec-table__model" aria-hidden="true">Forma 15 Air</span>16 ГБ</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Масса</th><td role="cell"><span class="spec-table__model" aria-hidden="true">Orbit 14 Pro</span>1,28 кг</td><td role="cell"><span class="spec-table__model" aria-hidden="true">Forma 15 Air</span>1,62 кг</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Цена</th><td role="cell"><span class="spec-table__model" aria-hidden="true">Orbit 14 Pro</span>89 990 ₽</td><td role="cell"><span class="spec-table__model" aria-hidden="true">Forma 15 Air</span>69 990 ₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">↯</span> Импульс</a>
+      <p>Учебный интернет-магазин электроники.</p></div>
+      <nav class="site-footer__nav" aria-label="Ссылки в подвале">
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#popular">Популярное</a>
+        <a href="contacts.html#faq">Частые вопросы</a>
+      </nav>
+    </div>
+  </footer>
+  <a class="back-top" href="#top" aria-label="Вернуться наверх">↑</a>
+
+  <p id="shop-announcement" class="shop-announcement" role="status"></p>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

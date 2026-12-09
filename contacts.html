@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контактная информация, обратная связь и ответы на вопросы.">
+  <title>Контакты — Импульс</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/interactive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">↯</span> Импульс</a>
+      <nav class="site-nav site-nav--wide" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Товары</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+      <details class="site-menu">
+        <summary class="site-menu__toggle">Меню</summary>
+        <nav class="site-nav site-nav--compact" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Товары</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+      </details>
+      <a class="site-header__action" href="order.html">Оставить заявку ↗</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="container page-intro">
+      <nav class="breadcrumb" aria-label="Хлебные крошки">
+        <ol><li><a href="index.html">Главная</a></li><li aria-current="page">Контакты</li></ol>
+      </nav>
+      <h1>Контакты</h1>
+      <p>Задайте вопрос о модели или найдите ответ в разделе частых вопросов.</p>
+    </div>
+    <div class="container">
+      <div class="form-layout" id="feedback">
+      <form class="panel shop-form" id="feedback-form" data-demo-form novalidate aria-describedby="feedback-hint">
+        <h2>Обратная связь</h2>
+        <p id="feedback-hint">Поля со звёздочкой обязательны. Используйте вымышленные данные. Проверка выполняется в браузере.</p>
+        <div class="shop-form__grid">
+          <div class="shop-form__field"><label for="feedback-name">Имя *</label><input id="feedback-name" name="name" type="text" required autocomplete="off" maxlength="80"></div>
+          <div class="shop-form__field"><label for="feedback-email">Электронная почта *</label><input id="feedback-email" name="email" type="email" required autocomplete="off" maxlength="120"></div>
+          <div class="shop-form__field"><label for="feedback-phone">Телефон *</label><input id="feedback-phone" name="phone" type="tel" required autocomplete="off" pattern="[+0-9][0-9\s+\-]{6,19}" placeholder="+7 000 000-00-00" aria-describedby="feedback-phone-hint"></div>
+          <div class="shop-form__field"><label for="feedback-topic">Тема *</label>
+            <select id="feedback-topic" name="topic" required><option value="">Выберите вариант</option><option>Помощь с выбором</option><option>Характеристики</option><option>Другой вопрос</option></select></div>
+        </div>
+        <p class="shop-form__note" id="feedback-phone-hint">Телефон: 10–15 цифр, пробелы и дефисы допустимы.</p>
+        <div class="shop-form__field"><label for="feedback-comment">Комментарий</label>
+          <textarea id="feedback-comment" name="comment" rows="4" maxlength="500"></textarea></div>
+        <div class="shop-form__check"><input id="feedback-consent" type="checkbox" name="consent" value="yes" required>
+          <label for="feedback-consent">Согласен на обработку указанных учебных данных *</label></div>
+        <button class="button" type="submit" disabled>Проверить сообщение ↗</button>
+        <p id="form-status" class="form-status" role="status" tabindex="-1"></p>
+        <noscript><p>Для проверки формы включите JavaScript.</p></noscript>
+      </form>
+        <aside class="panel">
+          <h2>Сведения о магазине</h2>
+          <address>Импульс · учебный магазин<br>Москва<br><a href="mailto:hello@impulse.example">hello@impulse.example</a></address>
+          <p>Контактные данные приведены для примера.</p>
+          <a href="#faq">Частые вопросы ↓</a>
+        </aside>
+      </div>
+      <section class="section faq" id="faq">
+        <h2>Частые вопросы</h2>
+        <details><summary>Где найти характеристики товара?</summary><p>Нажмите «Подробнее» на карточке в <a href="catalog.html">каталоге</a>. Таблица находится под описанием модели.</p></details>
+        <details><summary>Как сравнить два ноутбука?</summary><p>В <a href="catalog.html#compare">таблице сравнения</a> указаны экран, память, масса и цена каждой модели.</p></details>
+        <details><summary>Будет ли отправлена заявка?</summary><p>В учебной версии браузер проверяет введённые данные и показывает результат. Покупка и отправка заявки не выполняются.</p></details>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">↯</span> Импульс</a>
+      <p>Учебный интернет-магазин электроники.</p></div>
+      <nav class="site-footer__nav" aria-label="Ссылки в подвале">
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#popular">Популярное</a>
+        <a href="contacts.html#faq">Частые вопросы</a>
+      </nav>
+    </div>
+  </footer>
+  <a class="back-top" href="#top" aria-label="Вернуться наверх">↑</a>
+
+  <p id="shop-announcement" class="shop-announcement" role="status"></p>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

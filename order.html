@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебная форма заявки на электронику.">
+  <title>Заявка — Импульс</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/interactive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">↯</span> Импульс</a>
+      <nav class="site-nav site-nav--wide" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Товары</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html" aria-current="page">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <details class="site-menu">
+        <summary class="site-menu__toggle">Меню</summary>
+        <nav class="site-nav site-nav--compact" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Товары</a></li>
+          <li><a class="site-nav__link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a></li>
+          <li><a class="site-nav__link" href="order.html" aria-current="page">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      </details>
+      <a class="site-header__action" href="order.html">Оставить заявку ↗</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="container page-intro">
+      <nav class="breadcrumb" aria-label="Хлебные крошки">
+        <ol><li><a href="index.html">Главная</a></li><li aria-current="page">Заявка</li></ol>
+      </nav>
+      <h1>Заявка</h1>
+      <p>Выберите товар и заполните учебную форму.</p>
+    </div>
+    <div class="container form-layout">
+      <form class="panel shop-form" id="order-form" data-demo-form novalidate aria-describedby="order-hint">
+        <h2>Данные заявки</h2>
+        <p id="order-hint">Поля со звёздочкой обязательны. Используйте вымышленные данные. Проверка выполняется в браузере.</p>
+        <div class="shop-form__grid">
+          <div class="shop-form__field"><label for="order-name">Имя *</label><input id="order-name" name="name" type="text" required autocomplete="off" maxlength="80"></div>
+          <div class="shop-form__field"><label for="order-email">Электронная почта *</label><input id="order-email" name="email" type="email" required autocomplete="off" maxlength="120"></div>
+          <div class="shop-form__field"><label for="order-phone">Телефон *</label><input id="order-phone" name="phone" type="tel" required autocomplete="off" pattern="[+0-9][0-9\s+\-]{6,19}" placeholder="+7 000 000-00-00" aria-describedby="order-phone-hint"></div>
+          <div class="shop-form__field"><label for="order-topic">Товар *</label>
+            <select id="order-topic" name="topic" required><option value="">Выберите товар</option></select></div>
+        </div>
+        <p class="shop-form__note" id="order-phone-hint">Телефон: 10–15 цифр, пробелы и дефисы допустимы.</p>
+        <div class="shop-form__field"><label for="order-comment">Комментарий</label>
+          <textarea id="order-comment" name="comment" rows="4" maxlength="500"></textarea></div>
+        <div class="shop-form__check"><input id="order-consent" type="checkbox" name="consent" value="yes" required>
+          <label for="order-consent">Согласен на обработку указанных учебных данных *</label></div>
+        <button class="button" type="submit" disabled>Проверить заявку ↗</button>
+        <p id="form-status" class="form-status" role="status" tabindex="-1"></p>
+        <noscript><p>Для проверки формы включите JavaScript.</p></noscript>
+      </form>
+      <aside class="panel">
+        <h2>Перед оформлением</h2>
+        <ol><li>Сверьте модель и цену в каталоге.</li><li>Выберите модель в списке.</li><li>Заполните форму тестовыми данными.</li></ol>
+        <a href="catalog.html">Посмотреть каталог ↗</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true">↯</span> Импульс</a>
+      <p>Учебный интернет-магазин электроники.</p></div>
+      <nav class="site-footer__nav" aria-label="Ссылки в подвале">
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#popular">Популярное</a>
+        <a href="contacts.html#faq">Частые вопросы</a>
+      </nav>
+    </div>
+  </footer>
+  <a class="back-top" href="#top" aria-label="Вернуться наверх">↑</a>
+
+  <p id="shop-announcement" class="shop-announcement" role="status"></p>
+  <script src="js/data.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

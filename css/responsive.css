@@ -1,0 +1,91 @@
+/* Mobile first: stacked content, in-flow menu and full-width controls. */
+.site-nav--wide, .site-header__action { display: none; }
+.site-menu__toggle {
+  min-height: 44px;
+  min-width: 44px;
+  padding: .55rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--surface);
+  color: var(--accent-dark);
+  font-weight: 700;
+  cursor: pointer;
+}
+.site-header__inner { position: relative; }
+.site-menu { height: 0; }
+.site-menu[open] { height: auto; flex: 0 0 100%; }
+.site-menu > summary { position: absolute; inset: .95rem 0 auto auto; }
+.site-nav--compact { flex: 0 0 100%; min-width: 0; }
+.site-nav--compact .site-nav__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.site-nav--compact .site-nav__link { display: flex; align-items: center; min-height: 44px; }
+.catalog-layout > *, .form-layout > *, .product-detail__layout > * { min-width: 0; }
+.catalog-filter__demo select, .shop-form select, .shop-form input, .shop-form textarea { min-width: 0; max-width: 100%; }
+.catalog-filter nav ul { display: flex; flex-wrap: wrap; gap: .35rem; }
+.catalog-filter nav li { flex: 1 1 7.5rem; }
+.catalog-filter nav a { min-height: 44px; align-items: center; gap: .5rem; }
+.shop-form__check { align-items: flex-start; }
+.shop-form__check input { flex-shrink: 0; width: 1.3rem; height: 1.3rem; margin-top: .2rem; }
+.shop-form input, .shop-form textarea, .shop-form select, .shop-form .button { font-size: 1rem; }
+.shop-form .button { justify-self: stretch; }
+.table-scroll { max-width: 100%; }
+.spec-table { overflow-wrap: anywhere; }
+.spec-table th, .spec-table td { padding: .55rem; }
+.back-top { width: 44px; height: 44px; }
+.site-footer__inner { padding-bottom: 4rem; }
+form :is(input, textarea, select):focus-visible { outline-offset: 2px; }
+
+.spec-table__model {
+  display: block;
+  margin-bottom: .15rem;
+  color: var(--muted);
+  font-size: .83rem;
+  font-weight: 650;
+}
+.spec-table--compare, .spec-table--compare tbody, .spec-table--compare caption { display: block; }
+.spec-table--compare thead {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.spec-table--compare tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.spec-table--compare tbody th { grid-column: 1 / -1; background: var(--tint); }
+
+@media (min-width: 36rem) {
+  .card-grid, .info-grid, .shop-form__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shop-form .button { justify-self: start; }
+  .spec-table th, .spec-table td { padding: .75rem; }
+  .spec-table__model { display: none; }
+  .spec-table--compare { display: table; }
+  .spec-table--compare tbody { display: table-row-group; }
+  .spec-table--compare caption { display: table-caption; }
+  .spec-table--compare thead { position: static; inline-size: auto; block-size: auto; overflow: visible; clip-path: none; }
+
+  .spec-table--compare tbody tr { display: table-row; }
+  .spec-table--compare tbody th { background: transparent; }
+}
+@media (min-width: 48rem) {
+  :root { --header-offset: 6rem; }
+  .site-header { position: sticky; top: 0; }
+  .site-menu { display: none !important; }
+  .site-nav--wide { display: block; }
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); }
+  .hero__media { min-height: 24rem; }
+  .hero__media img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .product-detail__layout { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); }
+  .form-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}
+@media (min-width: 62rem) {
+  .site-header__action { display: inline-block; }
+  .card-grid, .info-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .catalog-layout { grid-template-columns: minmax(12rem, 15rem) minmax(0, 1fr); }
+  .catalog-layout .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .catalog-filter { position: sticky; top: var(--header-offset); }
+  .catalog-filter nav ul { display: block; }
+  .hero__media { min-height: 29rem; }
+}
+@media (min-width: 75rem) {
+  .catalog-layout .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
